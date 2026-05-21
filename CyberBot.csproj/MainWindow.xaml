@@ -1,0 +1,231 @@
+﻿<Window x:Class="CyberBot.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Cybersecurity Awareness Bot"
+        Height="700" Width="950"
+        MinHeight="600" MinWidth="800"
+        WindowStartupLocation="CenterScreen"
+        Background="#0A0E1A">
+
+    <Window.Resources>
+        <SolidColorBrush x:Key="DarkBg"      Color="#0A0E1A"/>
+        <SolidColorBrush x:Key="PanelBg"     Color="#0F1628"/>
+        <SolidColorBrush x:Key="BorderColor" Color="#1E3A5F"/>
+        <SolidColorBrush x:Key="AccentGreen" Color="#00FF88"/>
+        <SolidColorBrush x:Key="AccentBlue"  Color="#00BFFF"/>
+        <SolidColorBrush x:Key="AccentRed"   Color="#FF4444"/>
+        <SolidColorBrush x:Key="TextPrimary" Color="#E0F0FF"/>
+        <SolidColorBrush x:Key="TextMuted"   Color="#5A7A9A"/>
+
+        <Style x:Key="InputStyle" TargetType="TextBox">
+            <Setter Property="Background"   Value="#0F1628"/>
+            <Setter Property="Foreground"   Value="#E0F0FF"/>
+            <Setter Property="CaretBrush"   Value="#00FF88"/>
+            <Setter Property="BorderBrush"  Value="#1E3A5F"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="FontFamily"   Value="Consolas"/>
+            <Setter Property="FontSize"     Value="14"/>
+            <Setter Property="Padding"      Value="10,8"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="TextBox">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="4">
+                            <ScrollViewer x:Name="PART_ContentHost" Margin="{TemplateBinding Padding}"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="SendButtonStyle" TargetType="Button">
+            <Setter Property="Background"   Value="#00FF88"/>
+            <Setter Property="Foreground"   Value="#0A0E1A"/>
+            <Setter Property="FontFamily"   Value="Consolas"/>
+            <Setter Property="FontWeight"   Value="Bold"/>
+            <Setter Property="FontSize"     Value="13"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor"       Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="Bd"
+                                Background="{TemplateBinding Background}"
+                                CornerRadius="4"
+                                Padding="18,0">
+                            <ContentPresenter HorizontalAlignment="Center"
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="#00CC6A"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="#009950"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="ChipStyle" TargetType="Button">
+            <Setter Property="Background"   Value="#1E3A5F"/>
+            <Setter Property="Foreground"   Value="#00BFFF"/>
+            <Setter Property="FontFamily"   Value="Consolas"/>
+            <Setter Property="FontSize"     Value="11"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush"  Value="#2A4F7A"/>
+            <Setter Property="Cursor"       Value="Hand"/>
+            <Setter Property="Margin"       Value="4,2"/>
+            <Setter Property="Padding"      Value="10,4"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="Bd"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="12"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center"
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="#2A5080"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- HEADER -->
+        <Border Grid.Row="0" Background="#0A0E1A"
+                BorderBrush="#1E3A5F" BorderThickness="0,0,0,1"
+                Padding="16,10">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock Text="⬡" Foreground="#00FF88" FontSize="20" Margin="0,0,10,0" VerticalAlignment="Center"/>
+                    <TextBlock Text="CYBER" Foreground="#00FF88" FontFamily="Consolas" FontSize="18" FontWeight="Bold" VerticalAlignment="Center"/>
+                    <TextBlock Text="AWARE" Foreground="#00BFFF" FontFamily="Consolas" FontSize="18" FontWeight="Bold" VerticalAlignment="Center"/>
+                    <TextBlock Text=" BOT" Foreground="#5A7A9A" FontFamily="Consolas" FontSize="18" VerticalAlignment="Center"/>
+                </StackPanel>
+                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                    <Ellipse Width="8" Height="8" Fill="#00FF88" Margin="0,0,6,0"/>
+                    <TextBlock x:Name="StatusText" Text="ONLINE" Foreground="#00FF88" FontFamily="Consolas" FontSize="11"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- ASCII ART + HUD -->
+        <Border Grid.Row="1" Background="#0A0E1A"
+                BorderBrush="#1E3A5F" BorderThickness="0,0,0,1"
+                Padding="16,8">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock x:Name="AsciiArtBlock"
+                           FontFamily="Consolas" FontSize="9"
+                           Foreground="#1E3A5F"
+                           TextWrapping="NoWrap"
+                           HorizontalAlignment="Left"/>
+                <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="10,0,0,0">
+                    <Border Background="#0F1628" BorderBrush="#1E3A5F"
+                            BorderThickness="1" CornerRadius="4" Padding="10,6">
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0,0,0,3">
+                                <TextBlock Text="USER: " Foreground="#5A7A9A" FontFamily="Consolas" FontSize="10"/>
+                                <TextBlock x:Name="UserNameLabel" Text="---" Foreground="#00BFFF" FontFamily="Consolas" FontSize="10"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0,0,0,3">
+                                <TextBlock Text="MOOD: " Foreground="#5A7A9A" FontFamily="Consolas" FontSize="10"/>
+                                <TextBlock x:Name="MoodLabel" Text="---" Foreground="#00FF88" FontFamily="Consolas" FontSize="10"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="TOPIC: " Foreground="#5A7A9A" FontFamily="Consolas" FontSize="10"/>
+                                <TextBlock x:Name="TopicLabel" Text="---" Foreground="#FFB300" FontFamily="Consolas" FontSize="10"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- CHAT AREA -->
+        <ScrollViewer Grid.Row="2" x:Name="ChatScrollViewer"
+                      VerticalScrollBarVisibility="Auto"
+                      HorizontalScrollBarVisibility="Disabled"
+                      Background="#0A0E1A"
+                      Padding="12,8">
+            <StackPanel x:Name="ChatPanel" Margin="4"/>
+        </ScrollViewer>
+
+        <!-- QUICK CHIPS -->
+        <Border Grid.Row="3" Background="#0A0E1A"
+                BorderBrush="#1E3A5F" BorderThickness="0,1,0,0"
+                Padding="12,6">
+            <WrapPanel x:Name="ChipsPanel">
+                <Button Content="🔐 passwords"     Style="{StaticResource ChipStyle}" Click="Chip_Click"/>
+                <Button Content="🎣 phishing"      Style="{StaticResource ChipStyle}" Click="Chip_Click"/>
+                <Button Content="🔒 privacy"       Style="{StaticResource ChipStyle}" Click="Chip_Click"/>
+                <Button Content="🌐 safe browsing" Style="{StaticResource ChipStyle}" Click="Chip_Click"/>
+                <Button Content="🦠 malware"       Style="{StaticResource ChipStyle}" Click="Chip_Click"/>
+                <Button Content="📡 scams"         Style="{StaticResource ChipStyle}" Click="Chip_Click"/>
+                <Button Content="💡 give me a tip" Style="{StaticResource ChipStyle}" Click="Chip_Click"/>
+                <Button Content="🔄 tell me more"  Style="{StaticResource ChipStyle}" Click="Chip_Click"/>
+            </WrapPanel>
+        </Border>
+
+        <!-- INPUT BAR -->
+        <Border Grid.Row="4" Background="#0F1628"
+                BorderBrush="#1E3A5F" BorderThickness="0,1,0,0"
+                Padding="12,10">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBox x:Name="InputBox"
+                         Style="{StaticResource InputStyle}"
+                         Height="40"
+                         KeyDown="InputBox_KeyDown"
+                         TextChanged="InputBox_TextChanged"
+                         ToolTip="Type your message and press Enter"/>
+                <Button Grid.Column="1" Content="SEND ▶"
+                        Style="{StaticResource SendButtonStyle}"
+                        Height="40" Margin="8,0,0,0"
+                        Click="SendButton_Click"/>
+            </Grid>
+        </Border>
+
+        <!-- FOOTER -->
+        <Border Grid.Row="5" Background="#080B14" Padding="12,4">
+            <TextBlock x:Name="FooterText"
+                       Text="Press Enter or click SEND to chat  |  Use chips above for quick topics"
+                       Foreground="#2A4A6A" FontFamily="Consolas" FontSize="10"
+                       HorizontalAlignment="Center"/>
+        </Border>
+    </Grid>
+</Window>
