@@ -5,10 +5,13 @@ using System.Windows.Media;
 
 namespace CyberBot.Models
 {
+    // Creates chat bubbles for user and chatbot messages
     public static class MessageBubble
     {
+        // Creates a user message bubble
         public static UIElement CreateUser(string text)
         {
+            // Main border for the user bubble
             var border = new Border
             {
                 Background = new SolidColorBrush(Color.FromRgb(0x1E, 0x3A, 0x5F)),
@@ -21,7 +24,10 @@ namespace CyberBot.Models
                 MaxWidth = 560
             };
 
+            // Stack panel to hold username and message
             var stack = new StackPanel();
+
+            // Username label
             stack.Children.Add(new TextBlock
             {
                 Text = "YOU",
@@ -30,6 +36,8 @@ namespace CyberBot.Models
                 FontSize = 9,
                 Margin = new Thickness(0, 0, 0, 3)
             });
+
+            // User message text
             stack.Children.Add(new TextBlock
             {
                 Text = text,
@@ -40,12 +48,16 @@ namespace CyberBot.Models
                 LineHeight = 20
             });
 
+            // Add stack panel to border
             border.Child = stack;
+
             return border;
         }
 
+        // Creates chatbot message bubble
         public static UIElement CreateBot(string text, string hexColor = "#E0F0FF")
         {
+            // Main horizontal layout
             var outerStack = new StackPanel
             {
                 Orientation = Orientation.Horizontal,
@@ -53,6 +65,7 @@ namespace CyberBot.Models
                 HorizontalAlignment = HorizontalAlignment.Left
             };
 
+            // Bot avatar circle
             var avatar = new Border
             {
                 Width = 32,
@@ -64,6 +77,8 @@ namespace CyberBot.Models
                 Margin = new Thickness(0, 0, 8, 0),
                 VerticalAlignment = VerticalAlignment.Top
             };
+
+            // Symbol inside avatar
             avatar.Child = new TextBlock
             {
                 Text = "⬡",
@@ -73,6 +88,7 @@ namespace CyberBot.Models
                 VerticalAlignment = VerticalAlignment.Center
             };
 
+            // Main chatbot message border
             var border = new Border
             {
                 Background = new SolidColorBrush(Color.FromRgb(0x0F, 0x16, 0x28)),
@@ -83,7 +99,10 @@ namespace CyberBot.Models
                 MaxWidth = 560
             };
 
+            // Stack panel for bot text
             var stack = new StackPanel();
+
+            // Bot name label
             stack.Children.Add(new TextBlock
             {
                 Text = "CYBERBOT",
@@ -93,8 +112,10 @@ namespace CyberBot.Models
                 Margin = new Thickness(0, 0, 0, 3)
             });
 
+            // Add formatted chatbot text
             stack.Children.Add(BuildRichText(text, hexColor));
 
+            // Timestamp for the message
             stack.Children.Add(new TextBlock
             {
                 Text = DateTime.Now.ToString("HH:mm"),
@@ -105,12 +126,17 @@ namespace CyberBot.Models
                 HorizontalAlignment = HorizontalAlignment.Right
             });
 
+            // Add stack panel into border
             border.Child = stack;
+
+            // Add avatar and border into layout
             outerStack.Children.Add(avatar);
             outerStack.Children.Add(border);
+
             return outerStack;
         }
 
+        // Creates typing indicator bubble
         public static UIElement CreateTypingIndicator()
         {
             var outerStack = new StackPanel
@@ -120,6 +146,7 @@ namespace CyberBot.Models
                 HorizontalAlignment = HorizontalAlignment.Left
             };
 
+            // Typing bubble border
             var border = new Border
             {
                 Background = new SolidColorBrush(Color.FromRgb(0x0F, 0x16, 0x28)),
@@ -129,6 +156,7 @@ namespace CyberBot.Models
                 Padding = new Thickness(14, 10, 14, 10)
             };
 
+            // Typing dots
             border.Child = new TextBlock
             {
                 Text = "● ● ●",
@@ -138,9 +166,11 @@ namespace CyberBot.Models
             };
 
             outerStack.Children.Add(border);
+
             return outerStack;
         }
 
+        // Creates formatted rich text for chatbot messages
         private static TextBlock BuildRichText(string text, string hexColor)
         {
             var tb = new TextBlock
@@ -151,24 +181,40 @@ namespace CyberBot.Models
                 LineHeight = 20
             };
 
+            // Convert HEX colour into WPF colour
             var color = (Color)ColorConverter.ConvertFromString(hexColor);
+
+            // Split text using ** for bold formatting
             var parts = text.Split(new[] { "**" }, StringSplitOptions.None);
+
             bool bold = false;
 
+            // Loop through text sections
             foreach (var part in parts)
             {
-                if (string.IsNullOrEmpty(part)) { bold = !bold; continue; }
+                if (string.IsNullOrEmpty(part))
+                {
+                    bold = !bold;
+                    continue;
+                }
 
+                // Create text run
                 var run = new System.Windows.Documents.Run(part)
                 {
                     Foreground = bold
                         ? new SolidColorBrush(Color.FromRgb(0x00, 0xFF, 0x88))
                         : new SolidColorBrush(color),
+
                     FontWeight = bold ? FontWeights.Bold : FontWeights.Normal
                 };
+
+                // Add text run into TextBlock
                 tb.Inlines.Add(run);
+
+                // Toggle bold formatting
                 bold = !bold;
             }
+
             return tb;
         }
     }
