@@ -123,14 +123,14 @@ namespace CyberBot
 
                 // Display chatbot introduction
                 await AppendBotMessageAsync(
-                    $"Great to meet you, {raw}! 👋\n\n" +
+                    $"Great to meet you, {raw}! \n\n" +
                     "I can help you with:\n" +
-                    "  🔐  Password safety\n" +
-                    "  🎣  Phishing awareness\n" +
-                    "  🌐  Safe browsing habits\n" +
-                    "  🔒  Privacy protection\n" +
-                    "  🦠  Malware & viruses\n" +
-                    "  📡  Online scams\n\n" +
+                    "    Password safety\n" +
+                    "    Phishing awareness\n" +
+                    "    Safe browsing habits\n" +
+                    "    Privacy protection\n" +
+                    "    Malware & viruses\n" +
+                    "    Online scams\n\n" +
                     "What would you like to know about?");
 
                 return;

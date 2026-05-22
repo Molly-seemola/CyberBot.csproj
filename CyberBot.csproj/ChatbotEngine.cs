@@ -32,76 +32,76 @@ namespace CyberBot.Services
         {
             ["password"] = new List<string>
             {
-                "🔐 Use a **passphrase** of at least 16 characters — something like \"RedTiger!Jumps@River\" is far harder to crack than \"P@ssw0rd\".",
-                "🔐 Never reuse passwords across sites. A breach on one site gives attackers access to all others if you reuse credentials.",
-                "🔐 Enable a **password manager** (Bitwarden is free & open-source). It generates and stores unique passwords so you don't have to remember them.",
-                "🔐 Change passwords immediately if you get a breach notification. Check haveibeenpwned.com to see if your email has been exposed.",
-                "🔐 Turn on **multi-factor authentication (MFA)** wherever possible — even if your password is stolen, attackers can't log in without your second factor."
+                " Use a **passphrase** of at least 16 characters — something like \"RedTiger!Jumps@River\" is far harder to crack than \"P@ssw0rd\".",
+                " Never reuse passwords across sites. A breach on one site gives attackers access to all others if you reuse credentials.",
+                " Enable a **password manager** (Bitwarden is free & open-source). It generates and stores unique passwords so you don't have to remember them.",
+                " Change passwords immediately if you get a breach notification. Check haveibeenpwned.com to see if your email has been exposed.",
+                " Turn on **multi-factor authentication (MFA)** wherever possible — even if your password is stolen, attackers can't log in without your second factor."
             },
 
             ["phishing"] = new List<string>
             {
-                "🎣 Check the sender's email address carefully — scammers use addresses like \"support@amaz0n-help.com\" to trick you.",
-                "🎣 Hover over links before clicking. If the URL doesn't match the company's real domain, it's likely a phishing attempt.",
-                "🎣 Legitimate organisations NEVER ask for your password or payment details via email. Treat such requests as red flags.",
-                "🎣 Watch for urgency tactics — 'Your account will be closed in 24 hours!' is a classic pressure technique used in phishing.",
-                "🎣 When in doubt, go directly to the website by typing the URL yourself rather than clicking any link in the email."
+                " Check the sender's email address carefully — scammers use addresses like \"support@amaz0n-help.com\" to trick you.",
+                " Hover over links before clicking. If the URL doesn't match the company's real domain, it's likely a phishing attempt.",
+                " Legitimate organisations NEVER ask for your password or payment details via email. Treat such requests as red flags.",
+                " Watch for urgency tactics — 'Your account will be closed in 24 hours!' is a classic pressure technique used in phishing.",
+                " When in doubt, go directly to the website by typing the URL yourself rather than clicking any link in the email."
             },
 
             ["privacy"] = new List<string>
             {
-                "🔒 Review your social media privacy settings. Most platforms default to public — make sure only trusted people can see your personal info.",
-                "🔒 Use a VPN on public Wi-Fi to encrypt your traffic and prevent eavesdropping on coffee shop or airport networks.",
-                "🔒 Limit what apps can access. Many apps request camera, microphone, and location even when they don't need them.",
-                "🔒 Use a private/incognito browser mode or Firefox with privacy extensions to reduce tracking cookies.",
-                "🔒 Be cautious about what you share online — even deleted posts can be screenshotted and shared by others."
+                " Review your social media privacy settings. Most platforms default to public — make sure only trusted people can see your personal info.",
+                " Use a VPN on public Wi-Fi to encrypt your traffic and prevent eavesdropping on coffee shop or airport networks.",
+                " Limit what apps can access. Many apps request camera, microphone, and location even when they don't need them.",
+                " Use a private/incognito browser mode or Firefox with privacy extensions to reduce tracking cookies.",
+                " Be cautious about what you share online — even deleted posts can be screenshotted and shared by others."
             },
 
             ["browsing"] = new List<string>
             {
-                "🌐 Look for **HTTPS** (the padlock icon) in the address bar before entering any personal or payment information.",
-                "🌐 Keep your browser and its extensions updated — outdated software is a primary target for drive-by malware attacks.",
-                "🌐 Use an ad blocker like uBlock Origin. Malicious ads (malvertising) can infect your system just by being displayed.",
-                "🌐 Avoid downloading software from unofficial sources. Stick to official websites or trusted app stores.",
-                "🌐 Clear your browser cache and cookies regularly to remove stored session tokens that could be hijacked."
+                " Look for **HTTPS** (the padlock icon) in the address bar before entering any personal or payment information.",
+                " Keep your browser and its extensions updated — outdated software is a primary target for drive-by malware attacks.",
+                " Use an ad blocker like uBlock Origin. Malicious ads (malvertising) can infect your system just by being displayed.",
+                " Avoid downloading software from unofficial sources. Stick to official websites or trusted app stores.",
+                " Clear your browser cache and cookies regularly to remove stored session tokens that could be hijacked."
             },
 
             ["malware"] = new List<string>
             {
-                "🦠 Install reputable antivirus software and keep it updated. Windows Defender is surprisingly capable and free.",
-                "🦠 Never open email attachments you weren't expecting — even if they appear to come from a known contact.",
-                "🦠 Ransomware encrypts your files and demands payment. The best defence is regular offline backups (3-2-1 rule).",
-                "🦠 Avoid using USB drives of unknown origin. Attackers have left infected USB drives in car parks hoping people will plug them in.",
-                "🦠 Keep your operating system and applications patched. Most malware exploits known vulnerabilities that already have fixes available."
+                " Install reputable antivirus software and keep it updated. Windows Defender is surprisingly capable and free.",
+                " Never open email attachments you weren't expecting — even if they appear to come from a known contact.",
+                " Ransomware encrypts your files and demands payment. The best defence is regular offline backups (3-2-1 rule).",
+                " Avoid using USB drives of unknown origin. Attackers have left infected USB drives in car parks hoping people will plug them in.",
+                " Keep your operating system and applications patched. Most malware exploits known vulnerabilities that already have fixes available."
             },
 
             ["scam"] = new List<string>
             {
-                "📡 If an offer sounds too good to be true, it is. Lottery wins, crypto giveaways, and inheritance emails are classic scam formats.",
-                "📡 Tech support scams often start with a pop-up claiming your PC is infected. Microsoft and Apple will NEVER call you unsolicited.",
-                "📡 Romance scammers build emotional relationships over weeks before asking for money. Verify people's identities first.",
-                "📡 Verify phone numbers independently before calling back. Scammers spoof legitimate numbers to gain trust.",
-                "📡 If someone asks you to pay via gift cards or cryptocurrency, stop — that is a universal scam payment method."
+                " If an offer sounds too good to be true, it is. Lottery wins, crypto giveaways, and inheritance emails are classic scam formats.",
+                " Tech support scams often start with a pop-up claiming your PC is infected. Microsoft and Apple will NEVER call you unsolicited.",
+                " Romance scammers build emotional relationships over weeks before asking for money. Verify people's identities first.",
+                " Verify phone numbers independently before calling back. Scammers spoof legitimate numbers to gain trust.",
+                " If someone asks you to pay via gift cards or cryptocurrency, stop — that is a universal scam payment method."
             },
 
             ["2fa"] = new List<string>
             {
-                "🛡️ Two-factor authentication (2FA) adds a second verification step — even a stolen password won't grant access without it.",
-                "🛡️ Use an authenticator app (Google Authenticator, Authy) rather than SMS codes — SIM-swapping attacks can intercept SMS.",
-                "🛡️ Hardware security keys (like YubiKey) offer the strongest form of 2FA and are immune to phishing."
+                " Two-factor authentication (2FA) adds a second verification step — even a stolen password won't grant access without it.",
+                " Use an authenticator app (Google Authenticator, Authy) rather than SMS codes — SIM-swapping attacks can intercept SMS.",
+                " Hardware security keys (like YubiKey) offer the strongest form of 2FA and are immune to phishing."
             },
 
             ["vpn"] = new List<string>
             {
-                "📶 A VPN encrypts your internet traffic, hiding it from your ISP and hackers on public Wi-Fi.",
-                "📶 Not all VPNs are equal — avoid free VPNs that log and sell your data. Reputable paid options include Mullvad and ProtonVPN.",
-                "📶 A VPN won't make you anonymous — it shifts trust from your ISP to the VPN provider."
+                " A VPN encrypts your internet traffic, hiding it from your ISP and hackers on public Wi-Fi.",
+                " Not all VPNs are equal — avoid free VPNs that log and sell your data. Reputable paid options include Mullvad and ProtonVPN.",
+                " A VPN won't make you anonymous — it shifts trust from your ISP to the VPN provider."
             },
 
             ["how are you"] = new List<string>
             {
-                "I'm running at full capacity and ready to keep you safe online! 🛡️",
-                "All systems operational! Ask me anything about staying secure. 🔐",
+                "I'm running at full capacity and ready to keep you safe online! ",
+                "All systems operational! Ask me anything about staying secure. ",
                 "Fully online and threat-aware. How can I help protect you today?"
             },
 
@@ -194,11 +194,11 @@ namespace CyberBot.Services
 
             // Greeting responses
             if (ContainsAny(lower, "hello", "hi ", "hey", "good morning", "good afternoon"))
-                return BuildResponse($"Hello, {_userName}! 👋 What cybersecurity topic can I help you with today?", mood, "");
+                return BuildResponse($"Hello, {_userName}!  What cybersecurity topic can I help you with today?", mood, "");
 
             // Goodbye responses
             if (ContainsAny(lower, "bye", "goodbye", "exit", "quit"))
-                return BuildResponse($"Stay safe online, {_userName}! Remember: think before you click. 🛡️", mood, "");
+                return BuildResponse($"Stay safe online, {_userName}! Remember: think before you click. ", mood, "");
 
             // Thank you responses
             if (ContainsAny(lower, "thank", "thanks"))
