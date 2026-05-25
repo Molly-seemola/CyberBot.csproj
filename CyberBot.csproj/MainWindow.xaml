@@ -209,10 +209,10 @@
                 </Grid.ColumnDefinitions>
                 <TextBox x:Name="InputBox"
                          Style="{StaticResource InputStyle}"
-                         Height="40"
+                         Height="50"
                          KeyDown="InputBox_KeyDown"
                          TextChanged="InputBox_TextChanged"
-                         ToolTip="Type your message and press Enter"/>
+                         ToolTip="Type your message and press Enter" SelectionOpacity="0.5"/>
                 <Button Grid.Column="1" Content="SEND ▶"
                         Style="{StaticResource SendButtonStyle}"
                         Height="40" Margin="8,0,0,0"
