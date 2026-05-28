@@ -114,14 +114,14 @@ CyberBot Part 2 converts the console chatbot into a full **WPF GUI application**
 
 | Chip | Topic |
 |---|---|
-| 🔐 passwords | Password safety tips |
-| 🎣 phishing | Phishing detection |
-| 🔒 privacy | Privacy protection |
-| 🌐 safe browsing | Safe browsing habits |
-| 🦠 malware | Malware prevention |
-| 📡 scams | Online scam awareness |
-| 💡 give me a tip | Random cybersecurity tip |
-| 🔄 tell me more | Continue last topic |
+|  passwords | Password safety tips |
+|  phishing | Phishing detection |
+|  privacy | Privacy protection |
+|  safe browsing | Safe browsing habits |
+|  malware | Malware prevention |
+|  scams | Online scam awareness |
+|  give me a tip | Random cybersecurity tip |
+|  tell me more | Continue last topic |
 
 ---
 
@@ -168,7 +168,7 @@ Workflow file: `.github/workflows/dotnet.yml`
 
 **Seemola Mamoloko Molly**
 PROG6221 — POE Part 2
-Date: 09-04-2026
+
 
 ---
 
