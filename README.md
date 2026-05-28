@@ -8,18 +8,18 @@ CyberBot Part 2 converts the console chatbot into a full **WPF GUI application**
 
  Features
 
-- 🖥️ **WPF GUI** — Dark cyberpunk-themed interface with custom chat bubbles and avatars
-- 🔊 **Voice Greeting** — Plays spoken greeting on launch using `System.Speech`
-- 🎨 **ASCII Art Logo** — Displayed in the application header panel
-- 👤 **Personalised Chat** — Asks for your name and uses it throughout the conversation
-- 🔑 **Keyword Recognition** — Detects 8 cybersecurity topics automatically
-- 🔀 **Random Responses** — Multiple unique responses per topic, selected randomly
-- 💬 **Conversation Flow** — Follow-up phrases continue the last topic naturally
-- 🧠 **Memory & Recall** — Remembers your name and tracks your favourite topic
-- 😊 **Sentiment Detection** — Detects worried, frustrated, curious, or happy moods
-- ✅ **Input Validation** — Handles empty input and unknown queries gracefully
-- ⚡ **Quick Chips** — One-click topic buttons for fast navigation
-- 📊 **HUD Panel** — Live display of user name, detected mood, and current topic
+- **WPF GUI** — Dark cyberpunk-themed interface with custom chat bubbles and avatars
+- **Voice Greeting** — Plays spoken greeting on launch using `System.Speech`
+- **ASCII Art Logo** — Displayed in the application header panel
+- **Personalised Chat** — Asks for your name and uses it throughout the conversation
+- **Keyword Recognition** — Detects 8 cybersecurity topics automatically
+- **Random Responses** — Multiple unique responses per topic, selected randomly
+- **Conversation Flow** — Follow-up phrases continue the last topic naturally
+- **Memory & Recall** — Remembers your name and tracks your favourite topic
+- **Sentiment Detection** — Detects worried, frustrated, curious, or happy moods
+- **Input Validation** — Handles empty input and unknown queries gracefully
+- **Quick Chips** — One-click topic buttons for fast navigation
+- **HUD Panel** — Live display of user name, detected mood, and current topic
 
 ---
 
@@ -27,14 +27,14 @@ CyberBot Part 2 converts the console chatbot into a full **WPF GUI application**
 
 | Topic | Keywords Detected |
 |---|---|
-| 🔐 Passwords | password, passphrase, credential |
-| 🎣 Phishing | phishing, email scam, fake email |
-| 🔒 Privacy | privacy, private, personal data |
-| 🌐 Safe Browsing | browsing, https, website, internet |
-| 🦠 Malware | malware, virus, ransomware, trojan |
-| 📡 Scams | scam, fraud, fake, deceive |
-| 🛡️ Two-Factor Auth | 2fa, mfa, two factor, authenticator |
-| 📶 VPN | vpn, virtual private |
+|  Passwords | password, passphrase, credential |
+|  Phishing | phishing, email scam, fake email |
+|  Privacy | privacy, private, personal data |
+|  Safe Browsing | browsing, https, website, internet |
+|  Malware | malware, virus, ransomware, trojan |
+|  Scams | scam, fraud, fake, deceive |
+|  Two-Factor Auth | 2fa, mfa, two factor, authenticator |
+|  VPN | vpn, virtual private |
 
 ---
 
@@ -84,22 +84,22 @@ CyberBot Part 2 converts the console chatbot into a full **WPF GUI application**
 [BOT]  Welcome to the Cybersecurity Awareness Bot!
 [BOT]  Before we begin, what's your name?
 [YOU]  Molly
-[BOT]  Great to meet you, Molly! 👋
+[BOT]  Great to meet you, Molly! 
        I can help you with:
-         🔐 Password safety
-         🎣 Phishing awareness
-         🌐 Safe browsing habits
-         🔒 Privacy protection
-         🦠 Malware & viruses
-         📡 Online scams
+          Password safety
+          Phishing awareness
+          Safe browsing habits
+          Privacy protection
+          Malware & viruses
+          Online scams
 
 [YOU]  tell me about phishing
-[BOT]  🎣 Hover over links before clicking.
+[BOT]   Hover over links before clicking.
        If the URL doesn't match the company's
        real domain, it's likely a phishing attempt.
 
 [YOU]  tell me more
-[BOT]  🎣 Legitimate organisations NEVER ask for
+[BOT]   Legitimate organisations NEVER ask for
        your password via email. Treat such
        requests as red flags.
 
